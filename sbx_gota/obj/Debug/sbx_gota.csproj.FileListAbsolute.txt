@@ -50,7 +50,6 @@ C:\Users\kadye\Documents\RUBEN\sbx_gota-master\sbx_gota-master\sbx_gota\obj\Debu
 C:\Users\kadye\Documents\RUBEN\sbx_gota-master\sbx_gota-master\sbx_gota\obj\Debug\sbx_gota.exe
 C:\Users\kadye\Documents\RUBEN\sbx_gota-master\sbx_gota-master\sbx_gota\obj\Debug\sbx_gota.pdb
 C:\Users\kadye\Documents\RUBEN\sbx_gota\sbx_gota-master\sbx_gota-master\sbx_gota\obj\Debug\sbx_gota.csproj.AssemblyReference.cache
-C:\Users\kadye\Documents\RUBEN\sbx_gota\sbx_gota-master\sbx_gota-master\sbx_gota\obj\Debug\sbx_gota.exe.config
 C:\Users\kadye\Documents\RUBEN\sbx_gota\sbx_gota-master\sbx_gota-master\sbx_gota\obj\Debug\sbx_gota.exe
 C:\Users\kadye\Documents\RUBEN\sbx_gota\sbx_gota-master\sbx_gota-master\sbx_gota\obj\Debug\sbx_gota.pdb
 C:\Users\kadye\Documents\RUBEN\sbx_gota\sbx_gota-master\sbx_gota-master\sbx_gota\bin\Debug\sbx_gota.exe.config

@@ -1389,5 +1389,15 @@ namespace sbx_gota
                 btn_pago_total.Enabled = false;
             }
         }
+
+        private void groupBox1_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void groupBox2_Enter(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -47,12 +47,27 @@ namespace sbx_gota
             if (cbx_con_mora.Text == "En mora")
             {
                 var query = from row in v_dt.AsEnumerable()
-                            where row.Field<int>("DiasMora") > 0
+                            where row.Field<int>("DiasMora") > 0 && row.Field<string>("Estado") == "Pendiente"
                             select row;
+                //group row by new
+                //{
+                //    idCuentaCobro = row.Field<int>("Id_cuentaCobro"),
+                //    idcliente = row.Field<int>("idcliente")
+                //} into g
+                //select g.OrderByDescending(r => r.Field<int>("NumeroCuota")).First();
+
                 if (query.Count() > 0)
                 {
                     DataTable filteredTable = query.CopyToDataTable();
                     dtg_cobro_pendiente.DataSource = filteredTable;
+                    dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
+                    dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
+                    dtg_cobro_pendiente.Columns["Estado"].Visible = true;
+                    dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
+                    dtg_cobro_pendiente.Columns["FechaRegistros"].Visible = false;
                 }
             }
             else if (cbx_con_mora.Text == "Sin mora")
@@ -60,21 +75,51 @@ namespace sbx_gota
                 var query = from row in v_dt.AsEnumerable()
                             where row.Field<int>("DiasMora") == 0
                             select row;
+                //group row by new
+                //{
+                //    idCuentaCobro = row.Field<int>("Id_cuentaCobro"),
+                //    idcliente = row.Field<int>("idcliente")
+                //} into g
+                //select g.OrderByDescending(r => r.Field<int>("NumeroCuota")).First();
+
                 if (query.Count() > 0)
                 {
                     DataTable filteredTable = query.CopyToDataTable();
                     dtg_cobro_pendiente.DataSource = filteredTable;
+                    dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
+                    dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
+                    dtg_cobro_pendiente.Columns["Estado"].Visible = true;
+                    dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
+                    dtg_cobro_pendiente.Columns["FechaRegistros"].Visible = false;
                 }
             }
-            else if (cbx_con_mora.Text == "En mora & mora > 0")
+            else if (cbx_con_mora.Text == "En mora & campo mora > 0")
             {
                 var query = from row in v_dt.AsEnumerable()
-                            where row.Field<int>("DiasMora") > 0 && row.Field<decimal>("mora") > 0
+                            where row.Field<int>("DiasMora") > 0 && row.Field<string>("Estado") == "Pendiente" && row.Field<decimal>("mora") > 0
                             select row;
+                //group row by new
+                //{
+                //    idCuentaCobro = row.Field<int>("Id_cuentaCobro"),
+                //    idcliente = row.Field<int>("idcliente")
+                //} into g
+                //select g.OrderByDescending(r => r.Field<int>("NumeroCuota")).First();
+
                 if (query.Count() > 0)
                 {
                     DataTable filteredTable = query.CopyToDataTable();
                     dtg_cobro_pendiente.DataSource = filteredTable;
+                    dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
+                    dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
+                    dtg_cobro_pendiente.Columns["Estado"].Visible = true;
+                    dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
+                    dtg_cobro_pendiente.Columns["FechaRegistros"].Visible = false;
 
                     if (dtg_cobro_pendiente.Columns.Contains("mora"))
                     {
@@ -82,9 +127,70 @@ namespace sbx_gota
                     }
                 }
             }
+            else if (cbx_con_mora.Text == "Sin mora & campo mora > 0")
+            {
+                var query = from row in v_dt.AsEnumerable()
+                            where row.Field<int>("DiasMora") == 0 && row.Field<decimal>("mora") > 0
+                            select row;
+                //group row by new
+                //{
+                //    idCuentaCobro = row.Field<int>("Id_cuentaCobro"),
+                //    idcliente = row.Field<int>("idcliente")
+                //} into g
+                //select g.OrderByDescending(r => r.Field<int>("NumeroCuota")).First();
+
+                if (query.Count() > 0)
+                {
+                    DataTable filteredTable = query.CopyToDataTable();
+                    dtg_cobro_pendiente.DataSource = filteredTable;
+                    dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
+                    dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
+                    dtg_cobro_pendiente.Columns["Estado"].Visible = true;
+                    dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
+                    dtg_cobro_pendiente.Columns["FechaRegistros"].Visible = false;
+                }
+            }
+            else if (cbx_con_mora.Text == "campo mora > 0")
+            {
+                var query = from row in v_dt.AsEnumerable()
+                            where row.Field<decimal>("mora") > 0
+                            select row;
+                //group row by new
+                //{
+                //    idCuentaCobro = row.Field<int>("Id_cuentaCobro"),
+                //    idcliente = row.Field<int>("idcliente")
+                //} into g
+                //select g.OrderByDescending(r => r.Field<int>("NumeroCuota")).First();
+
+                if (query.Count() > 0)
+                {
+                    DataTable filteredTable = query.CopyToDataTable();
+                    dtg_cobro_pendiente.DataSource = filteredTable;
+                    dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
+                    dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
+                    dtg_cobro_pendiente.Columns["Estado"].Visible = true;
+                    dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
+                    dtg_cobro_pendiente.Columns["FechaRegistros"].Visible = false;
+                }
+            }
             else
             {
                 dtg_cobro_pendiente.DataSource = v_dt;
+
+                dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
+                dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
+                dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
+                dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
+                dtg_cobro_pendiente.Columns["Estado"].Visible = true;
+                dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
+                dtg_cobro_pendiente.Columns["FechaRegistros"].Visible = false;
             }
         }
 
@@ -108,12 +214,27 @@ namespace sbx_gota
             if (cbx_con_mora.Text == "En mora")
             {
                 var query = from row in v_dt.AsEnumerable()
-                            where row.Field<int>("DiasMora") > 0
+                            where row.Field<int>("DiasMora") > 0 && row.Field<string>("Estado") == "Pendiente"
                             select row;
+                //group row by new
+                //{
+                //    idCuentaCobro = row.Field<int>("Id_cuentaCobro"),
+                //    idcliente = row.Field<int>("idcliente")
+                //} into g
+                //select g.OrderByDescending(r => r.Field<int>("NumeroCuota")).First();
+
                 if (query.Count() > 0)
                 {
                     DataTable filteredTable = query.CopyToDataTable();
                     dtg_cobro_pendiente.DataSource = filteredTable;
+                    dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
+                    dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
+                    dtg_cobro_pendiente.Columns["Estado"].Visible = true;
+                    dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
+                    dtg_cobro_pendiente.Columns["FechaRegistros"].Visible = false;
                 }
             }
             else if (cbx_con_mora.Text == "Sin mora")
@@ -121,15 +242,122 @@ namespace sbx_gota
                 var query = from row in v_dt.AsEnumerable()
                             where row.Field<int>("DiasMora") == 0
                             select row;
+                //group row by new
+                //{
+                //    idCuentaCobro = row.Field<int>("Id_cuentaCobro"),
+                //    idcliente = row.Field<int>("idcliente")
+                //} into g
+                //select g.OrderByDescending(r => r.Field<int>("NumeroCuota")).First();
+
                 if (query.Count() > 0)
                 {
                     DataTable filteredTable = query.CopyToDataTable();
                     dtg_cobro_pendiente.DataSource = filteredTable;
+                    dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
+                    dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
+                    dtg_cobro_pendiente.Columns["Estado"].Visible = true;
+                    dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
+                    dtg_cobro_pendiente.Columns["FechaRegistros"].Visible = false;
+                }
+            }
+            else if (cbx_con_mora.Text == "En mora & campo mora > 0")
+            {
+                var query = from row in v_dt.AsEnumerable()
+                            where row.Field<int>("DiasMora") > 0 && row.Field<string>("Estado") == "Pendiente" && row.Field<decimal>("mora") > 0
+                            select row;
+                //group row by new
+                //{
+                //    idCuentaCobro = row.Field<int>("Id_cuentaCobro"),
+                //    idcliente = row.Field<int>("idcliente")
+                //} into g
+                //select g.OrderByDescending(r => r.Field<int>("NumeroCuota")).First();
+
+                if (query.Count() > 0)
+                {
+                    DataTable filteredTable = query.CopyToDataTable();
+                    dtg_cobro_pendiente.DataSource = filteredTable;
+                    dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
+                    dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
+                    dtg_cobro_pendiente.Columns["Estado"].Visible = true;
+                    dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
+                    dtg_cobro_pendiente.Columns["FechaRegistros"].Visible = false;
+
+                    if (dtg_cobro_pendiente.Columns.Contains("mora"))
+                    {
+                        dtg_cobro_pendiente.Columns["mora"].DefaultCellStyle.Format = "N0";
+                    }
+                }
+            }
+            else if (cbx_con_mora.Text == "Sin mora & campo mora > 0")
+            {
+                var query = from row in v_dt.AsEnumerable()
+                            where row.Field<int>("DiasMora") == 0 && row.Field<decimal>("mora") > 0
+                            select row;
+                //group row by new
+                //{
+                //    idCuentaCobro = row.Field<int>("Id_cuentaCobro"),
+                //    idcliente = row.Field<int>("idcliente")
+                //} into g
+                //select g.OrderByDescending(r => r.Field<int>("NumeroCuota")).First();
+
+                if (query.Count() > 0)
+                {
+                    DataTable filteredTable = query.CopyToDataTable();
+                    dtg_cobro_pendiente.DataSource = filteredTable;
+                    dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
+                    dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
+                    dtg_cobro_pendiente.Columns["Estado"].Visible = true;
+                    dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
+                    dtg_cobro_pendiente.Columns["FechaRegistros"].Visible = false;
+                }
+            }
+            else if (cbx_con_mora.Text == "campo mora > 0")
+            {
+                var query = from row in v_dt.AsEnumerable()
+                            where row.Field<decimal>("mora") > 0
+                            select row;
+                //group row by new
+                //{
+                //    idCuentaCobro = row.Field<int>("Id_cuentaCobro"),
+                //    idcliente = row.Field<int>("idcliente")
+                //} into g
+                //select g.OrderByDescending(r => r.Field<int>("NumeroCuota")).First();
+
+                if (query.Count() > 0)
+                {
+                    DataTable filteredTable = query.CopyToDataTable();
+                    dtg_cobro_pendiente.DataSource = filteredTable;
+                    dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
+                    dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
+                    dtg_cobro_pendiente.Columns["Estado"].Visible = true;
+                    dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
+                    dtg_cobro_pendiente.Columns["FechaRegistros"].Visible = false;
                 }
             }
             else
             {
                 dtg_cobro_pendiente.DataSource = v_dt;
+
+                dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
+                dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
+                dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
+                dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
+                dtg_cobro_pendiente.Columns["Estado"].Visible = true;
+                dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
+                dtg_cobro_pendiente.Columns["FechaRegistros"].Visible = false;
             }
         }
 
@@ -152,7 +380,7 @@ namespace sbx_gota
             if (dtg_cobro_pendiente.Rows.Count > 0)
             {
                 v_filas = dtg_cobro_pendiente.CurrentRow.Index;
-                v_dato = dtg_cobro_pendiente[10, v_filas].Value.ToString();
+                v_dato = dtg_cobro_pendiente[11, v_filas].Value.ToString();
                 cls_Cuenta_Cobro.v_buscar = v_dato;
                 v_dt = cls_Cuenta_Cobro.mtd_consultar_cuenta_cobro_exacto();
                 DataRow row = v_dt.Rows[0];
@@ -245,6 +473,19 @@ namespace sbx_gota
                 }
             }
             Excel.Visible = true;
+        }
+
+        private void cbx_con_mora_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (cbx_con_mora.Text == "campo mora > 0") 
+            {
+                cbx_estado.SelectedIndex = 4; //Todos
+                cbx_estado.Enabled = false;
+            }
+            else
+            {
+                cbx_estado.Enabled = true;
+            }
         }
     }
 }

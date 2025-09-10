@@ -85,7 +85,7 @@
             // 
             this.txt_cuentaCobro.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.txt_cuentaCobro.Enabled = false;
-            this.txt_cuentaCobro.Location = new System.Drawing.Point(505, 15);
+            this.txt_cuentaCobro.Location = new System.Drawing.Point(509, 9);
             this.txt_cuentaCobro.Margin = new System.Windows.Forms.Padding(4);
             this.txt_cuentaCobro.MaxLength = 200;
             this.txt_cuentaCobro.Name = "txt_cuentaCobro";
@@ -101,7 +101,7 @@
             this.btn_buscar.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gray;
             this.btn_buscar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_buscar.Image = ((System.Drawing.Image)(resources.GetObject("btn_buscar.Image")));
-            this.btn_buscar.Location = new System.Drawing.Point(821, 11);
+            this.btn_buscar.Location = new System.Drawing.Point(825, 5);
             this.btn_buscar.Margin = new System.Windows.Forms.Padding(4);
             this.btn_buscar.Name = "btn_buscar";
             this.btn_buscar.Size = new System.Drawing.Size(29, 27);
@@ -114,7 +114,7 @@
             this.label2.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(378, 17);
+            this.label2.Location = new System.Drawing.Point(382, 11);
             this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(106, 17);
@@ -157,7 +157,7 @@
             this.groupBox1.Controls.Add(this.txt_vlr_prestamo);
             this.groupBox1.Controls.Add(this.label1);
             this.groupBox1.Controls.Add(this.txt_identificacion);
-            this.groupBox1.Location = new System.Drawing.Point(16, 58);
+            this.groupBox1.Location = new System.Drawing.Point(16, 42);
             this.groupBox1.Margin = new System.Windows.Forms.Padding(4);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Padding = new System.Windows.Forms.Padding(4);
@@ -165,6 +165,7 @@
             this.groupBox1.TabIndex = 66;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Info Cuenta cobro";
+            this.groupBox1.Enter += new System.EventHandler(this.groupBox1_Enter);
             // 
             // label17
             // 
@@ -605,14 +606,15 @@
             this.groupBox2.Controls.Add(this.panel1);
             this.groupBox2.Controls.Add(this.btn_pago_total);
             this.groupBox2.Controls.Add(this.dtg_plan_pagos);
-            this.groupBox2.Location = new System.Drawing.Point(16, 348);
+            this.groupBox2.Location = new System.Drawing.Point(16, 328);
             this.groupBox2.Margin = new System.Windows.Forms.Padding(4);
             this.groupBox2.Name = "groupBox2";
             this.groupBox2.Padding = new System.Windows.Forms.Padding(4);
-            this.groupBox2.Size = new System.Drawing.Size(1220, 432);
+            this.groupBox2.Size = new System.Drawing.Size(1220, 406);
             this.groupBox2.TabIndex = 67;
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "Plan de pagos";
+            this.groupBox2.Enter += new System.EventHandler(this.groupBox2_Enter);
             // 
             // btn_abono_adicional
             // 
@@ -645,7 +647,7 @@
             this.btn_refinanciar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_refinanciar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
             this.btn_refinanciar.ForeColor = System.Drawing.Color.White;
-            this.btn_refinanciar.Location = new System.Drawing.Point(1044, 385);
+            this.btn_refinanciar.Location = new System.Drawing.Point(1044, 356);
             this.btn_refinanciar.Margin = new System.Windows.Forms.Padding(4);
             this.btn_refinanciar.Name = "btn_refinanciar";
             this.btn_refinanciar.Size = new System.Drawing.Size(168, 38);
@@ -658,7 +660,7 @@
             // 
             this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.panel1.Controls.Add(this.lbl_pago_total);
-            this.panel1.Location = new System.Drawing.Point(184, 385);
+            this.panel1.Location = new System.Drawing.Point(184, 356);
             this.panel1.Margin = new System.Windows.Forms.Padding(4);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(292, 39);
@@ -689,7 +691,7 @@
             this.btn_pago_total.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_pago_total.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
             this.btn_pago_total.ForeColor = System.Drawing.Color.White;
-            this.btn_pago_total.Location = new System.Drawing.Point(8, 385);
+            this.btn_pago_total.Location = new System.Drawing.Point(8, 356);
             this.btn_pago_total.Margin = new System.Windows.Forms.Padding(4);
             this.btn_pago_total.Name = "btn_pago_total";
             this.btn_pago_total.Size = new System.Drawing.Size(168, 38);
@@ -717,7 +719,7 @@
             this.dtg_plan_pagos.ReadOnly = true;
             this.dtg_plan_pagos.RowHeadersWidth = 51;
             this.dtg_plan_pagos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dtg_plan_pagos.Size = new System.Drawing.Size(1204, 316);
+            this.dtg_plan_pagos.Size = new System.Drawing.Size(1204, 290);
             this.dtg_plan_pagos.TabIndex = 0;
             this.dtg_plan_pagos.DoubleClick += new System.EventHandler(this.dtg_plan_pagos_DoubleClick);
             // 
@@ -725,7 +727,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1249, 793);
+            this.ClientSize = new System.Drawing.Size(1257, 744);
             this.Controls.Add(this.groupBox2);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.label2);

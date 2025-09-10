@@ -103,7 +103,7 @@
             this.btn_exportar_excel.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gray;
             this.btn_exportar_excel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_exportar_excel.Image = ((System.Drawing.Image)(resources.GetObject("btn_exportar_excel.Image")));
-            this.btn_exportar_excel.Location = new System.Drawing.Point(54, 11);
+            this.btn_exportar_excel.Location = new System.Drawing.Point(87, 11);
             this.btn_exportar_excel.Margin = new System.Windows.Forms.Padding(4);
             this.btn_exportar_excel.Name = "btn_exportar_excel";
             this.btn_exportar_excel.Size = new System.Drawing.Size(27, 25);
@@ -126,7 +126,7 @@
             "Pago superior",
             "Pago",
             "Todos"});
-            this.cbx_estado.Location = new System.Drawing.Point(89, 11);
+            this.cbx_estado.Location = new System.Drawing.Point(122, 11);
             this.cbx_estado.Margin = new System.Windows.Forms.Padding(4);
             this.cbx_estado.Name = "cbx_estado";
             this.cbx_estado.Size = new System.Drawing.Size(143, 24);
@@ -144,13 +144,16 @@
             this.cbx_con_mora.Items.AddRange(new object[] {
             "Todos",
             "En mora",
-            "En mora & mora > 0",
-            "Sin mora"});
-            this.cbx_con_mora.Location = new System.Drawing.Point(241, 11);
+            "campo mora > 0",
+            "En mora & campo mora > 0",
+            "Sin mora",
+            "Sin mora & campo mora > 0"});
+            this.cbx_con_mora.Location = new System.Drawing.Point(274, 11);
             this.cbx_con_mora.Margin = new System.Windows.Forms.Padding(4);
             this.cbx_con_mora.Name = "cbx_con_mora";
             this.cbx_con_mora.Size = new System.Drawing.Size(181, 24);
             this.cbx_con_mora.TabIndex = 15;
+            this.cbx_con_mora.SelectedIndexChanged += new System.EventHandler(this.cbx_con_mora_SelectedIndexChanged);
             // 
             // cbx_tipo_filtro
             // 
@@ -164,7 +167,7 @@
             this.cbx_tipo_filtro.Items.AddRange(new object[] {
             "Por fecha",
             "Todos"});
-            this.cbx_tipo_filtro.Location = new System.Drawing.Point(430, 10);
+            this.cbx_tipo_filtro.Location = new System.Drawing.Point(463, 10);
             this.cbx_tipo_filtro.Margin = new System.Windows.Forms.Padding(4);
             this.cbx_tipo_filtro.Name = "cbx_tipo_filtro";
             this.cbx_tipo_filtro.Size = new System.Drawing.Size(143, 24);
@@ -174,7 +177,7 @@
             // 
             this.label2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(585, 15);
+            this.label2.Location = new System.Drawing.Point(618, 15);
             this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(31, 16);
@@ -185,7 +188,7 @@
             // 
             this.Ffin.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.Ffin.AutoSize = true;
-            this.Ffin.Location = new System.Drawing.Point(840, 15);
+            this.Ffin.Location = new System.Drawing.Point(873, 15);
             this.Ffin.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Ffin.Name = "Ffin";
             this.Ffin.Size = new System.Drawing.Size(36, 16);
@@ -196,7 +199,7 @@
             // 
             this.dtp_fecha_fin.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.dtp_fecha_fin.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtp_fecha_fin.Location = new System.Drawing.Point(885, 11);
+            this.dtp_fecha_fin.Location = new System.Drawing.Point(918, 11);
             this.dtp_fecha_fin.Margin = new System.Windows.Forms.Padding(4);
             this.dtp_fecha_fin.Name = "dtp_fecha_fin";
             this.dtp_fecha_fin.Size = new System.Drawing.Size(171, 22);
@@ -206,7 +209,7 @@
             // 
             this.dtp_fecha_ini.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.dtp_fecha_ini.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtp_fecha_ini.Location = new System.Drawing.Point(629, 11);
+            this.dtp_fecha_ini.Location = new System.Drawing.Point(662, 11);
             this.dtp_fecha_ini.Margin = new System.Windows.Forms.Padding(4);
             this.dtp_fecha_ini.Name = "dtp_fecha_ini";
             this.dtp_fecha_ini.Size = new System.Drawing.Size(201, 22);
@@ -246,7 +249,7 @@
             this.btn_buscar.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gray;
             this.btn_buscar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_buscar.Image = ((System.Drawing.Image)(resources.GetObject("btn_buscar.Image")));
-            this.btn_buscar.Location = new System.Drawing.Point(1336, 7);
+            this.btn_buscar.Location = new System.Drawing.Point(1369, 7);
             this.btn_buscar.Margin = new System.Windows.Forms.Padding(4);
             this.btn_buscar.Name = "btn_buscar";
             this.btn_buscar.Size = new System.Drawing.Size(29, 27);
@@ -258,7 +261,7 @@
             // 
             this.txt_buscar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.txt_buscar.ForeColor = System.Drawing.Color.Gray;
-            this.txt_buscar.Location = new System.Drawing.Point(1065, 10);
+            this.txt_buscar.Location = new System.Drawing.Point(1098, 10);
             this.txt_buscar.Margin = new System.Windows.Forms.Padding(4);
             this.txt_buscar.Name = "txt_buscar";
             this.txt_buscar.Size = new System.Drawing.Size(261, 22);

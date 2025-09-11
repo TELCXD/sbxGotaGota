@@ -75,3 +75,4 @@ C:\Users\kadye\Documents\RUBEN\sbx_gota\sbx_gota-master\sbx_gota-master\sbx_gota
 C:\Users\kadye\Documents\RUBEN\sbx_gota\sbx_gota-master\sbx_gota-master\sbx_gota\obj\Debug\sbx_gota.csproj.GenerateResource.cache
 C:\Users\kadye\Documents\RUBEN\sbx_gota\sbx_gota-master\sbx_gota-master\sbx_gota\obj\Debug\sbx_gota.csproj.CoreCompileInputs.cache
 C:\Users\kadye\Documents\RUBEN\sbx_gota\sbx_gota-master\sbx_gota-master\sbx_gota\obj\Debug\sbx_gota.frm_agrega_abono_adicional.resources
+C:\Users\kadye\Documents\RUBEN\sbx_gota\sbx_gota-master\sbx_gota-master\sbx_gota\obj\Debug\sbx_gota.exe.config

@@ -63,7 +63,7 @@ namespace sbx_gota
                     dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
                     dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
-                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
                     dtg_cobro_pendiente.Columns["Estado"].Visible = true;
                     dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
@@ -89,7 +89,7 @@ namespace sbx_gota
                     dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
                     dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
-                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
                     dtg_cobro_pendiente.Columns["Estado"].Visible = true;
                     dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
@@ -115,7 +115,7 @@ namespace sbx_gota
                     dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
                     dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
-                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
                     dtg_cobro_pendiente.Columns["Estado"].Visible = true;
                     dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
@@ -146,7 +146,7 @@ namespace sbx_gota
                     dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
                     dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
-                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
                     dtg_cobro_pendiente.Columns["Estado"].Visible = true;
                     dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
@@ -172,7 +172,7 @@ namespace sbx_gota
                     dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
                     dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
-                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
                     dtg_cobro_pendiente.Columns["Estado"].Visible = true;
                     dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
@@ -186,7 +186,7 @@ namespace sbx_gota
                 dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
                 dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
                 dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
-                dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                dtg_cobro_pendiente.Columns["VlrCuota"].Visible = true;
                 dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
                 dtg_cobro_pendiente.Columns["Estado"].Visible = true;
                 dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
@@ -230,7 +230,7 @@ namespace sbx_gota
                     dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
                     dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
-                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
                     dtg_cobro_pendiente.Columns["Estado"].Visible = true;
                     dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
@@ -256,7 +256,7 @@ namespace sbx_gota
                     dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
                     dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
-                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
                     dtg_cobro_pendiente.Columns["Estado"].Visible = true;
                     dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
@@ -282,7 +282,7 @@ namespace sbx_gota
                     dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
                     dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
-                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
                     dtg_cobro_pendiente.Columns["Estado"].Visible = true;
                     dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
@@ -313,7 +313,7 @@ namespace sbx_gota
                     dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
                     dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
-                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
                     dtg_cobro_pendiente.Columns["Estado"].Visible = true;
                     dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
@@ -339,7 +339,7 @@ namespace sbx_gota
                     dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
                     dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
-                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                    dtg_cobro_pendiente.Columns["VlrCuota"].Visible = true;
                     dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
                     dtg_cobro_pendiente.Columns["Estado"].Visible = true;
                     dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
@@ -353,7 +353,7 @@ namespace sbx_gota
                 dtg_cobro_pendiente.Columns["IdCliente"].Visible = false;
                 dtg_cobro_pendiente.Columns["NumeroCuota"].Visible = true;
                 dtg_cobro_pendiente.Columns["FechaCuota"].Visible = true;
-                dtg_cobro_pendiente.Columns["VlrCuota"].Visible = false;
+                dtg_cobro_pendiente.Columns["VlrCuota"].Visible = true;
                 dtg_cobro_pendiente.Columns["idPlanPagos"].Visible = false;
                 dtg_cobro_pendiente.Columns["Estado"].Visible = true;
                 dtg_cobro_pendiente.Columns["NumeroIdentificacion"].Visible = false;
